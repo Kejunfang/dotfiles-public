@@ -26,3 +26,8 @@ _Avoid_: Alternative tool, backup tool
 A tool removed from future provisioning while its existing data or workflow is
 still being migrated elsewhere.
 _Avoid_: Deleted tool, unused tool
+
+**Agent instructions**:
+Repository-owned guidance that keeps agent behavior consistent across development
+computers.
+_Avoid_: Local agent settings, personal prompt
