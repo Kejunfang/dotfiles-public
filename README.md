@@ -65,7 +65,6 @@ conda activate dev
 - Browser compatibility: Google Chrome.
 - AI tools: Claude Code, Codex.
 - Productivity: LibreOffice.
-- Utilities: Karabiner-Elements.
 - Communication: Discord.
 - Python environment manager: Miniconda.
 
@@ -114,16 +113,6 @@ git config --global --unset-all user.email
 - Use Safari as the main browser.
 - Use Chrome when a required browser extension is unavailable in Safari.
 - Sign in and configure Chrome synchronization manually.
-
-### Karabiner-Elements
-
-Karabiner-Elements is installed automatically, but macOS permissions and key
-mappings must be enabled manually:
-
-1. Map Caps Lock to Left Control.
-2. Open [Karabiner complex modifications](https://ke-complex-modifications.pqrs.org/).
-3. Enable the Vim-style Escape mapping.
-4. Enable the Vi-style arrow mapping for `fn + h/j/k/l`.
 
 ## Conda
 
