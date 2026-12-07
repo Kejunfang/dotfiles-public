@@ -55,8 +55,8 @@ conda activate dev
 ### Command-line tools
 
 - Search: ripgrep.
-- Development: Git, GitHub CLI, Node.js, OpenJDK, pipx.
-- Media, archives, and documents: FFmpeg, p7zip, Pandoc.
+- Development: Git, GitHub CLI, Node.js, OpenJDK, pipx, pnpm, uv.
+- Media, archives, and documents: FFmpeg, Pandoc, 7-Zip (`sevenzip`), Tectonic.
 - Downloads: wget.
 
 ### Applications
@@ -121,8 +121,8 @@ Mac, Conda is located under `/opt/homebrew/Caskroom/miniconda/base`.
 
 `setup.sh` runs `conda init zsh` and creates or updates the environment declared
 in `environment.yml`. The current `dev` environment uses Python 3.12 and includes
-data science, notebook, formatting, computer vision, and browser automation
-packages. It also downloads the Chromium, Firefox, and WebKit browser binaries
+data science, machine learning (TensorFlow, PyTorch), notebook, formatting,
+computer vision, game (pygame), and browser automation packages. It also downloads the Chromium, Firefox, and WebKit browser binaries
 required by Playwright.
 
 Do not install project dependencies into `base`. Homebrew can treat its managed
@@ -143,19 +143,19 @@ conda env remove -n dev    # delete the dev environment
 To stop Conda from activating `base` when a terminal opens:
 
 ```bash
-conda config --set auto_activate_base false
+conda config --set auto_activate false
 ```
 
-After intentionally adding a direct dependency, update `environment.yml`. A
-portable list of explicitly requested Conda packages can be inspected with:
+After intentionally adding a direct dependency, update `environment.yml`. To
+review the commands previously used to change the `dev` environment:
 
 ```bash
-conda env export -n dev --from-history
+grep '^# cmd:' "$(conda info --base)/envs/dev/conda-meta/history"
 ```
 
 Do not replace `environment.yml` blindly with a full export. Full exports contain
 platform-specific transitive dependencies and can contain a local `prefix` path.
-Packages installed with pip are not included by `--from-history`, so keep those
+The history above does not include packages installed with pip, so keep those
 under the `pip:` section manually.
 
 ## Reference videos

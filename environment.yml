@@ -1,16 +1,22 @@
 name: dev
 channels:
   - defaults
+  - conda-forge
 dependencies:
   - python=3.12
+  - jupyter
+  - matplotlib
+  - numpy
+  - pandas
+  - pytorch
   - scikit-learn
+  - conda-forge::pygame
+  - conda-forge::seaborn
+  - conda-forge::tensorflow
+  - conda-forge::torchvision
   - pip
   - pip:
       - black
       - isort
-      - jupyterlab
-      - matplotlib
-      - notebook
       - opencv-python
-      - pandas
       - playwright

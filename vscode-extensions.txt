@@ -1,4 +1,5 @@
 anthropic.claude-code
+james-yu.latex-workshop
 ms-python.python
 ms-toolsai.jupyter
 openai.chatgpt
