@@ -158,6 +158,24 @@ platform-specific transitive dependencies and can contain a local `prefix` path.
 The history above does not include packages installed with pip, so keep those
 under the `pip:` section manually.
 
+## LaTeX
+
+LaTeX Workshop builds with `latexmk` by default, which this setup does not
+install. To build with Tectonic, add this to the VS Code user `settings.json`:
+
+```json
+"latex-workshop.latex.tools": [
+  {
+    "name": "tectonic",
+    "command": "tectonic",
+    "args": ["--synctex", "--keep-logs", "%DOC%.tex"]
+  }
+],
+"latex-workshop.latex.recipes": [
+  { "name": "tectonic", "tools": ["tectonic"] }
+]
+```
+
 ## Reference videos
 
 1. [Git tutorial](https://www.youtube.com/watch?v=FKXRiAiQFiY&list=LL)
